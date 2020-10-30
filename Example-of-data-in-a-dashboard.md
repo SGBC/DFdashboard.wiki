@@ -4,7 +4,6 @@ Som det ser ut nu så läser jag bara ut data en gång per dag oxå (använder a
  
 2020-08-18
  
-----------------------------------------------------------------------------------------------------
 THE KEY VALUES:
 Nr of milking cows, milking > 0 kg: 131
 Avarage 7 days, nr of pass smartgate: 8.05
