@@ -4,7 +4,8 @@ Som det ser ut nu så läser jag bara ut data en gång per dag oxå (använder a
  
 2020-08-18
  
-THE KEY VALUES:
+
+
 Nr of milking cows, milking > 0 kg: 131
 Avarage 7 days, nr of pass smartgate: 8.05
 Avarage 7 days, nr of milkings: 2.3
@@ -21,7 +22,7 @@ Number of liters produced in: August: 82478.6
 Avarage 7 days, milking Volym. 43 cows in lactation 0-100   : 38.13
 Avarage 7 days, milking Volym. 46 cows in lactation 101-200 : 41.3
 Avarage 7 days, milking Volym. 46 cows in lactation 201-    : 32.75
-----------------------------------------------------------------------------------------------------
+
  
 Search for bad economy cows
 ['Nr:1 AnimalId:1962   milkVolym:  16.7  Concentrate: 2.53  Corn: 5.75  Lactation:21 Resultatet: ', '-18Kr']
