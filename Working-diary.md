@@ -1,3 +1,8 @@
+### Weekly report 5 (2020-12-04)
+Axel:
+* Moved all backend code to Github and standarized most code with Björn.
+* Added some new functions.
+
 ### 2020-12-04
 Tomas: ¨
 * Needs to set up read access to Gigacow data.
