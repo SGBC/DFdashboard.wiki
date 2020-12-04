@@ -1,6 +1,6 @@
 ### Week 5 report (2020-12-04)
 Axel:
-* Moved all backend code to Github and standarized most code with Björn.
+* Moved all backend code to Github and standardized most code with Björn.
 * Added some new functions.
 
 ### 2020-12-04
