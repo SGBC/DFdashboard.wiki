@@ -1,3 +1,9 @@
+### 2020-12-04
+Tomas: ¨
+* Needs to set up read access to Gigacow data.
+* Fix key values for a week from Niklas
+* Need to set up the staging server where farmers can access their Dashboard (will take more than a week I think).
+
 ### 2020-11-27
 Tomas feedback: It is important that we use Github to create a shared codebase where we can keep track of the project. With a shared codebase on Github it means that you don't end up spending Christmas desperately trying to get the four different codebases to work together. As a supervisor I strongly encourage you to:
 
