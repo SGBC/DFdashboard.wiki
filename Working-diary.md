@@ -3,6 +3,11 @@ Axel:
 * Moved all backend code to Github and standardized most code with Björn.
 * Added some new functions.
 
+Björn:
+* Moved all backend code to Github and standardized most code with Axel.
+* Added some new functions.
+* Ran all finished backend code and uploaded all resulting keyvalue data to Github.
+
 ### 2020-12-04
 Tomas: ¨
 * Needs to set up read access to Gigacow data.
