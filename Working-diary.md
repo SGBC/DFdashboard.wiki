@@ -8,6 +8,10 @@ Björn:
 * Added some new functions.
 * Ran all finished backend code and uploaded all resulting keyvalue data to Github.
 
+Yuting:
+* Managed to draw interactive diagrams based on CSV files.
+* Re-designed the layout of the dashboard.
+
 ### 2020-12-04
 Tomas: ¨
 * Needs to set up read access to Gigacow data.
