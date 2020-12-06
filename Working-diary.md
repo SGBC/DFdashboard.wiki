@@ -11,6 +11,7 @@ Björn:
 Yuting:
 * Managed to draw interactive diagrams based on CSV files.
 * Re-designed the layout of the dashboard.
+
 Muhammad:
 
 * Worked on Administrative page for web application
