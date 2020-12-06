@@ -11,6 +11,10 @@ Björn:
 Yuting:
 * Managed to draw interactive diagrams based on CSV files.
 * Re-designed the layout of the dashboard.
+Muhammad:
+
+* Worked on Administrative page for web application
+* Functions for importing CSV files from external source. 
 
 ### 2020-12-04
 Tomas: ¨
