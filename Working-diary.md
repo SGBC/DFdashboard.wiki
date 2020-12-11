@@ -1,3 +1,9 @@
+### Week 6 report (2020-12-11)
+
+
+Tomas to do list: 
+Contact farmer about food.
+
 ### Week 5 report (2020-12-04)
 Axel:
 * Moved all backend code to Github and standardized most code with Björn.
