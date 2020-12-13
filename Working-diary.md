@@ -1,5 +1,7 @@
 ### Week 6 report (2020-12-11)
-
+Björn:
+* Worked on functions.
+* Studied food data for understanding.
 
 Tomas to do list: 
 Contact farmer about food.
