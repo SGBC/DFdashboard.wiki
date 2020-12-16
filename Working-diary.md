@@ -3,6 +3,11 @@ Björn:
 * Worked on functions.
 * Studied food data for understanding.
 
+Yuting:
+* Keep working on the dashboard layout.
+* Tried to recycle code.
+* Sealed the HTML style into CSS files.
+
 Tomas to do list: 
 Contact farmer about food.
 
