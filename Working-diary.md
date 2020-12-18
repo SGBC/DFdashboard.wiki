@@ -1,4 +1,7 @@
 ### Week 6 report (2020-12-11)
+Axel:
+* Worked on functions.
+
 Björn:
 * Worked on functions.
 * Studied food data for understanding.
