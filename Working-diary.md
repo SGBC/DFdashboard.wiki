@@ -1,3 +1,9 @@
+### Week 7 report (2020-12-18)
+Yuting:
+* Added a home page and login page to the webapp.
+* Implemented most functions for the interfaces.
+
+
 ### Week 6 report (2020-12-11)
 Axel:
 * Worked on functions.
