@@ -3,6 +3,10 @@ Yuting:
 * Added a home page and login page to the webapp.
 * Implemented most functions for the interfaces.
 
+Björn:
+* Worked on functions.
+* Added testdata with traceable farm information removed to github.
+
 
 ### Week 6 report (2020-12-11)
 Axel:
