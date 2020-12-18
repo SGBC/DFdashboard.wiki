@@ -1,6 +1,7 @@
 ### Week 7 report (2020-12-18)
 Axel:
-* 
+* Worked on functions.
+* Commented and polished existing backend code.
 
 Björn:
 * Worked on functions.
