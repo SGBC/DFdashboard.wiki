@@ -1,3 +1,9 @@
+### Week 10 report (2021-01-08)
+Björn:
+* Worked on functions.
+* Writen on the report.
+* Worked the design of the poster.
+
 ### Week 7 report (2020-12-18)
 Axel:
 * Worked on functions.
