@@ -7,7 +7,7 @@ Axel:
 Björn:
 * Worked on functions.
 * Worked on the report.
-* Worked on poster.
+* Worked on the poster.
 
 ### Week 7 report (2020-12-18)
 Axel:
